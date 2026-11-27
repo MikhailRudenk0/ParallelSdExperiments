@@ -1,0 +1,3 @@
+[submodule "repos/DeepSpec"]
+	path = repos/DeepSpec
+	url = https://github.com/deepseek-ai/DeepSpec.git

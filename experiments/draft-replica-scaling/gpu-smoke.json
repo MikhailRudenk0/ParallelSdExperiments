@@ -1,0 +1,118 @@
+{
+  "claims": "Generic causal-LM full-sequence forward only (KV cache disabled); not the DFlash/DSpark draft loop. No cross-GPU speedup or end-to-end speculative-decoding claim.",
+  "deterministic_output_check": {
+    "checked_values": 4096,
+    "max_abs_difference": 0.0,
+    "passed": true,
+    "scope": "uniformly_spaced_sample_of_logits"
+  },
+  "dtype": "float16",
+  "evidence_type": "gpu_synthetic_harness_smoke_test",
+  "experiment": "causal_lm_forward_batch_scaling",
+  "model": "synthetic-random-init(vocab=8192,hidden=256,layers=2,heads=4)",
+  "multi_gpu_concurrency_tested": false,
+  "results": [
+    {
+      "batch_size": 1,
+      "iterations": 20,
+      "latency_seconds": {
+        "max": 0.00041050929576158524,
+        "mean": 0.00030560269951820376,
+        "min": 0.00028436724096536636,
+        "p50": 0.00029400549829006195,
+        "p90": 0.0003216257318854332
+      },
+      "memory_bytes": {
+        "allocated_after_run": 20118528,
+        "peak_allocated": 22346752,
+        "peak_reserved": 27262976,
+        "reserved_after_run": 27262976
+      },
+      "prompt_tokens_per_iteration": 128,
+      "prompt_tokens_per_second": 418844.4676758343,
+      "requests_per_second": 3272.2224037174556,
+      "sequence_length": 128
+    },
+    {
+      "batch_size": 2,
+      "iterations": 20,
+      "latency_seconds": {
+        "max": 0.0003777984529733658,
+        "mean": 0.00029977983795106413,
+        "min": 0.00028565339744091034,
+        "p50": 0.00029372796416282654,
+        "p90": 0.00030930154025554657
+      },
+      "memory_bytes": {
+        "allocated_after_run": 20119552,
+        "peak_allocated": 24576000,
+        "peak_reserved": 48234496,
+        "reserved_after_run": 48234496
+      },
+      "prompt_tokens_per_iteration": 256,
+      "prompt_tokens_per_second": 853960.0319678246,
+      "requests_per_second": 6671.562749748629,
+      "sequence_length": 128
+    },
+    {
+      "batch_size": 4,
+      "iterations": 20,
+      "latency_seconds": {
+        "max": 0.00031855981796979904,
+        "mean": 0.0003077859990298748,
+        "min": 0.00029509421437978745,
+        "p50": 0.0003079557791352272,
+        "p90": 0.0003143223002552986
+      },
+      "memory_bytes": {
+        "allocated_after_run": 20121600,
+        "peak_allocated": 29034496,
+        "peak_reserved": 50331648,
+        "reserved_after_run": 50331648
+      },
+      "prompt_tokens_per_iteration": 512,
+      "prompt_tokens_per_second": 1663493.4714827735,
+      "requests_per_second": 12996.042745959168,
+      "sequence_length": 128
+    },
+    {
+      "batch_size": 8,
+      "iterations": 20,
+      "latency_seconds": {
+        "max": 0.0003454117104411125,
+        "mean": 0.00033237170428037646,
+        "min": 0.0003264108672738075,
+        "p50": 0.0003306278958916664,
+        "p90": 0.0003415960818529129
+      },
+      "memory_bytes": {
+        "allocated_after_run": 20125696,
+        "peak_allocated": 37951488,
+        "peak_reserved": 50331648,
+        "reserved_after_run": 50331648
+      },
+      "prompt_tokens_per_iteration": 1024,
+      "prompt_tokens_per_second": 3080888.014270287,
+      "requests_per_second": 24069.437611486617,
+      "sequence_length": 128
+    }
+  ],
+  "run_kind": "synthetic_causal_lm_forward_harness_smoke_test",
+  "seed": 1234,
+  "single_gpu_performance_evidence": true,
+  "system": {
+    "active_cuda_devices": 1,
+    "cuda_runtime_version": "12.8",
+    "device": "cuda:0",
+    "gpu_compute_capability": "12.0",
+    "gpu_name": "NVIDIA GeForce RTX 5090 Laptop GPU",
+    "gpu_total_memory_bytes": 25148850176,
+    "platform": "Linux-7.0.0-31-generic-x86_64-with-glibc2.39",
+    "python_version": "3.12.3",
+    "torch_version": "2.8.0+cu128",
+    "visible_cuda_device_count": 1
+  },
+  "timestamp_utc": "2026-11-22T21:01:45.530776+00:00",
+  "warmup_iterations": 5,
+  "workload_scope": "full_sequence_causal_lm_forward_no_kv_cache_no_draft_generation"
+}

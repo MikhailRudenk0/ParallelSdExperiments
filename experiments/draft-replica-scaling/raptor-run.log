@@ -1,0 +1,514 @@
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights: 100%|██████████| 399/399 [00:00<00:00, 15710.92it/s]
+Loading weights:   0%|          | 0/64 [00:00<?, ?it/s]Loading weights: 100%|██████████| 64/64 [00:00<00:00, 16112.57it/s]
+{
+  "deterministic_output_check": {
+    "confidence_outputs_equal_with_tolerance": true,
+    "draft_probs_argmax_equal_across_runs": true,
+    "draft_probs_argmax_matches_samples": true,
+    "draft_probs_dtype": "float32",
+    "draft_probs_shape": [
+      1,
+      7,
+      151936
+    ],
+    "draft_probs_tensor_bytes": 4254208,
+    "max_confidence_abs_difference": 0.0,
+    "sampled_tokens_equal": true,
+    "verify_input_ids_equal": true
+  },
+  "device": {
+    "active_gpu_count": 1,
+    "compute_capability": "12.0",
+    "cuda_runtime_version": "12.8",
+    "device": "cuda:0",
+    "name": "NVIDIA GeForce RTX 5090 Laptop GPU",
+    "torch_version": "2.8.0+cu128",
+    "total_memory_bytes": 25148850176,
+    "visible_gpu_count": 1
+  },
+  "draft": {
+    "attention_implementation": "sdpa",
+    "block_size": 7,
+    "checkpoint_id": "deepseek-ai/dspark_qwen3_8b_block7",
+    "dtype": "bfloat16",
+    "implementation": "local DeepSpec Qwen3DSparkModel + forward_dspark_draft_block",
+    "loaded_gpu_memory": {
+      "allocated_bytes": 4753505280,
+      "free_bytes": 19543359488,
+      "reserved_bytes": 4791992320,
+      "total_bytes": 25148850176
+    },
+    "mask_token_id": 151669,
+    "num_draft_layers": 5,
+    "requested_revision": "main",
+    "resolved_revision": "03326e5043815da1f81b109078b2889737c26017",
+    "source_root": "/work/repos/DeepSpec",
+    "target_hidden_tuple_indices": [
+      2,
+      10,
+      18,
+      26,
+      34
+    ],
+    "target_layer_ids": [
+      1,
+      9,
+      17,
+      25,
+      33
+    ]
+  },
+  "experiment": "real_dspark_qwen3_8b_draft_block_batch_scaling",
+  "results": [
+    {
+      "batch_size": 1,
+      "block_size": 7,
+      "confidence_logits_shape": [
+        1,
+        7
+      ],
+      "confidence_threshold": 0.0,
+      "confidence_threshold_scope": "zero threshold; full block always retained",
+      "draft_backbone_latency_seconds": {
+        "max": 0.003749450668692589,
+        "mean": 0.003737016813829541,
+        "min": 0.003657672554254532,
+        "p50": 0.0037413034588098526,
+        "p90": 0.003749025985598564
+      },
+      "draft_probs_dtype": "float32",
+      "draft_probs_shape": [
+        1,
+        7,
+        151936
+      ],
+      "draft_probs_tensor_bytes": 4254208,
+      "draft_proposal_latency_seconds": {
+        "max": 0.006320121698081493,
+        "mean": 0.006303906906396151,
+        "min": 0.006214591674506664,
+        "p50": 0.006309824995696545,
+        "p90": 0.006316971965134144
+      },
+      "draft_token_count": 7,
+      "first_sample_proposed_text": "**Report Summary\n\n- Summaries",
+      "first_sample_proposed_token_ids": [
+        334,
+        10361,
+        21517,
+        271,
+        12,
+        8116,
+        89333
+      ],
+      "iterations": 20,
+      "memory_after_measurement": {
+        "allocated_bytes": 4759201280,
+        "free_bytes": 19534970880,
+        "reserved_bytes": 4798283776,
+        "total_bytes": 25148850176
+      },
+      "memory_peaks": {
+        "peak_allocated_bytes": 4770763264,
+        "peak_includes_draft_probs_tensor": true,
+        "peak_reserved_bytes": 4798283776
+      },
+      "proposed_draft_tokens_per_second": 1110.422489408524,
+      "requests_per_second": 158.6317842012177,
+      "sequence_length": 139,
+      "target_hidden_host_to_draft_gpu_copy_bytes": 5693440,
+      "target_hidden_host_to_draft_gpu_copy_seconds": 0.0007906276732683182,
+      "verify_input_ids_shape": [
+        1,
+        8
+      ]
+    },
+    {
+      "batch_size": 2,
+      "block_size": 7,
+      "confidence_logits_shape": [
+        2,
+        7
+      ],
+      "confidence_threshold": 0.0,
+      "confidence_threshold_scope": "zero threshold; full block always retained",
+      "draft_backbone_latency_seconds": {
+        "max": 0.0047192880883812904,
+        "mean": 0.00470650102943182,
+        "min": 0.004693113267421722,
+        "p50": 0.004706867970526218,
+        "p90": 0.004710821434855461
+      },
+      "draft_probs_dtype": "float32",
+      "draft_probs_shape": [
+        2,
+        7,
+        151936
+      ],
+      "draft_probs_tensor_bytes": 8508416,
+      "draft_proposal_latency_seconds": {
+        "max": 0.007017110474407673,
+        "mean": 0.006974903261289,
+        "min": 0.006958030164241791,
+        "p50": 0.006973745301365852,
+        "p90": 0.006980660371482372
+      },
+      "draft_token_count": 7,
+      "first_sample_proposed_text": "**Report Summary\n\n- Summaries",
+      "first_sample_proposed_token_ids": [
+        334,
+        10361,
+        21517,
+        271,
+        12,
+        8116,
+        89333
+      ],
+      "iterations": 20,
+      "memory_after_measurement": {
+        "allocated_bytes": 4764894720,
+        "free_bytes": 19507707904,
+        "reserved_bytes": 4825546752,
+        "total_bytes": 25148850176
+      },
+      "memory_peaks": {
+        "peak_allocated_bytes": 4788013568,
+        "peak_includes_draft_probs_tensor": true,
+        "peak_reserved_bytes": 4825546752
+      },
+      "proposed_draft_tokens_per_second": 2007.196297287817,
+      "requests_per_second": 286.7423281839738,
+      "sequence_length": 139,
+      "target_hidden_host_to_draft_gpu_copy_bytes": 11386880,
+      "target_hidden_host_to_draft_gpu_copy_seconds": 0.0016445880755782127,
+      "verify_input_ids_shape": [
+        2,
+        8
+      ]
+    },
+    {
+      "batch_size": 4,
+      "block_size": 7,
+      "confidence_logits_shape": [
+        4,
+        7
+      ],
+      "confidence_threshold": 0.0,
+      "confidence_threshold_scope": "zero threshold; full block always retained",
+      "draft_backbone_latency_seconds": {
+        "max": 0.006836872547864914,
+        "mean": 0.006803563935682178,
+        "min": 0.006791979074478149,
+        "p50": 0.006798221729695797,
+        "p90": 0.006822237744927406
+      },
+      "draft_probs_dtype": "float32",
+      "draft_probs_shape": [
+        4,
+        7,
+        151936
+      ],
+      "draft_probs_tensor_bytes": 17016832,
+      "draft_proposal_latency_seconds": {
+        "max": 0.009528101421892643,
+        "mean": 0.009490670543164015,
+        "min": 0.009478531777858734,
+        "p50": 0.00948375929147005,
+        "p90": 0.009509783238172531
+      },
+      "draft_token_count": 7,
+      "first_sample_proposed_text": "**Report Summary\n\n- Summaries",
+      "first_sample_proposed_token_ids": [
+        334,
+        10361,
+        21517,
+        271,
+        12,
+        8116,
+        89333
+      ],
+      "iterations": 20,
+      "memory_after_measurement": {
+        "allocated_bytes": 4776576512,
+        "free_bytes": 19465764864,
+        "reserved_bytes": 4867489792,
+        "total_bytes": 25148850176
+      },
+      "memory_peaks": {
+        "peak_allocated_bytes": 4826280448,
+        "peak_includes_draft_probs_tensor": true,
+        "peak_reserved_bytes": 4867489792
+      },
+      "proposed_draft_tokens_per_second": 2950.265723865841,
+      "requests_per_second": 421.4665319808345,
+      "sequence_length": 139,
+      "target_hidden_host_to_draft_gpu_copy_bytes": 22773760,
+      "target_hidden_host_to_draft_gpu_copy_seconds": 0.0033107250928878784,
+      "verify_input_ids_shape": [
+        4,
+        8
+      ]
+    },
+    {
+      "batch_size": 8,
+      "block_size": 7,
+      "confidence_logits_shape": [
+        8,
+        7
+      ],
+      "confidence_threshold": 0.0,
+      "confidence_threshold_scope": "zero threshold; full block always retained",
+      "draft_backbone_latency_seconds": {
+        "max": 0.009801045060157776,
+        "mean": 0.009762306185439228,
+        "min": 0.009726661257445812,
+        "p50": 0.009754249826073647,
+        "p90": 0.009797860868275166
+      },
+      "draft_probs_dtype": "float32",
+      "draft_probs_shape": [
+        8,
+        7,
+        151936
+      ],
+      "draft_probs_tensor_bytes": 34033664,
+      "draft_proposal_latency_seconds": {
+        "max": 0.012620031833648682,
+        "mean": 0.012575906747952104,
+        "min": 0.012536969967186451,
+        "p50": 0.01256562676280737,
+        "p90": 0.012616847641766071
+      },
+      "draft_token_count": 7,
+      "first_sample_proposed_text": "**Report Summary\n\n- Summaries",
+      "first_sample_proposed_token_ids": [
+        334,
+        10361,
+        21517,
+        271,
+        12,
+        8116,
+        89333
+      ],
+      "iterations": 20,
+      "memory_after_measurement": {
+        "allocated_bytes": 4799645184,
+        "free_bytes": 19383975936,
+        "reserved_bytes": 4949278720,
+        "total_bytes": 25148850176
+      },
+      "memory_peaks": {
+        "peak_allocated_bytes": 4892722176,
+        "peak_includes_draft_probs_tensor": true,
+        "peak_reserved_bytes": 4949278720
+      },
+      "proposed_draft_tokens_per_second": 4452.959227700952,
+      "requests_per_second": 636.1370325287076,
+      "sequence_length": 139,
+      "target_hidden_host_to_draft_gpu_copy_bytes": 45547520,
+      "target_hidden_host_to_draft_gpu_copy_seconds": 0.006008206866681576,
+      "verify_input_ids_shape": [
+        8,
+        8
+      ]
+    }
+  ],
+  "run_kind": "real_target_and_real_draft_single_gpu_benchmark",
+  "scope": "Single GPU only. Real target prompt prefill and actual DSpark draft proposal path. The host-staged target-hidden copy back to the draft GPU is measured separately and excluded from draft latency; this does not model direct inter-GPU transfer or overlap. No target verifier, no end-to-end speculative decoding, and no multi-GPU concurrency test.",
+  "target": {
+    "attention_implementation": "sdpa",
+    "checkpoint_id": "Qwen/Qwen3-8B",
+    "dtype": "bfloat16",
+    "gpu_memory_after_target_freed": {
+      "allocated_bytes": 8519680,
+      "free_bytes": 24314380288,
+      "reserved_bytes": 20971520,
+      "total_bytes": 25148850176
+    },
+    "loaded_gpu_memory_after_load": {
+      "allocated_bytes": 16383596544,
+      "free_bytes": 7866417152,
+      "reserved_bytes": 16536043520,
+      "total_bytes": 25148850176
+    },
+    "prefill_batch_size": 8,
+    "prefill_context_and_host_offload_wall_seconds": 0.543459702283144,
+    "prefill_peak_memory": {
+      "peak_allocated_bytes": 16821646848,
+      "peak_reserved_bytes": 17100177408
+    },
+    "prefill_sequence_length": 139,
+    "requested_revision": "main",
+    "resolved_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "tokenizer_resolved_revision": null
+  },
+  "timestamp_utc": "2026-11-23T00:47:29.199442+00:00",
+  "workload": {
+    "batch_sizes": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "confidence_threshold": 0.0,
+    "confidence_threshold_scope": "zero threshold; full block always retained",
+    "draft_proposal_path": "forward_dspark_draft_block + model.compute_logits + model.sample_draft_tokens (greedy, including Markov head) + confidence head + full-block verify_input_ids + draft_probs=logits_to_probs(corrected_logits, temperature=0.0)",
+    "measured_iterations": 20,
+    "prompt": "Imagine a language model service receiving many independent user requests. For each request, a small draft model predicts a short continuation, then a much larger target model verifies those predictions in parallel. Verification may accept several draft tokens at once; a rejected token requires the target to sample a correction. Explain this process with a report-summary example. Describe what information the draft needs from the target and why the two models may use different numbers of GPUs. Then discuss splitting a batch among independent draft replicas, and why identical deterministic replicas create duplicate candidates for the same request. Finish with an experiment comparing one GPU processing a large batch against multiple GPUs processing smaller disjoint batches, using latency, aggregate throughput, and memory as measurements.",
+    "prompt_token_count": 139,
+    "prompt_token_ids": [
+      51057,
+      264,
+      4128,
+      1614,
+      2473,
+      12308,
+      1657,
+      9489,
+      1196,
+      7388,
+      13,
+      1752,
+      1817,
+      1681,
+      11,
+      264,
+      2613,
+      9960,
+      1614,
+      55878,
+      264,
+      2805,
+      41171,
+      11,
+      1221,
+      264,
+      1753,
+      8131,
+      2169,
+      1614,
+      87856,
+      1846,
+      19898,
+      304,
+      15279,
+      13,
+      55473,
+      1231,
+      4193,
+      3807,
+      9960,
+      11211,
+      518,
+      3055,
+      26,
+      264,
+      17551,
+      3950,
+      7460,
+      279,
+      2169,
+      311,
+      6077,
+      264,
+      26262,
+      13,
+      81917,
+      419,
+      1882,
+      448,
+      264,
+      1895,
+      65610,
+      3110,
+      13,
+      60785,
+      1128,
+      1995,
+      279,
+      9960,
+      3880,
+      504,
+      279,
+      2169,
+      323,
+      3170,
+      279,
+      1378,
+      4119,
+      1231,
+      990,
+      2155,
+      5109,
+      315,
+      70403,
+      13,
+      5005,
+      4263,
+      44373,
+      264,
+      7162,
+      4221,
+      9489,
+      9960,
+      80801,
+      11,
+      323,
+      3170,
+      19516,
+      72349,
+      80801,
+      1855,
+      22513,
+      11178,
+      369,
+      279,
+      1852,
+      1681,
+      13,
+      35533,
+      448,
+      458,
+      9342,
+      26297,
+      825,
+      22670,
+      8692,
+      264,
+      3460,
+      7162,
+      2348,
+      5248,
+      70403,
+      8692,
+      9155,
+      84784,
+      44792,
+      11,
+      1667,
+      39270,
+      11,
+      23192,
+      63762,
+      11,
+      323,
+      4938,
+      438,
+      21595,
+      13
+    ],
+    "real_target_hidden_states_dtype_on_host": "bfloat16",
+    "real_target_hidden_states_shape": [
+      8,
+      139,
+      20480
+    ],
+    "repeated_prompt_for_batch_scaling": true,
+    "seed": 1234,
+    "target_next_token_id": 4710,
+    "target_next_token_text": " \n\n",
+    "warmup_iterations": 5
+  }
+}
+
+Saved real-model results: /work/experiments/draft-replica-scaling/real-dspark-results.json

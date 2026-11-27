@@ -1,0 +1,61 @@
+{
+  "claims": "CPU-only generic causal-LM full-sequence forward validation (KV cache disabled); not the DFlash/DSpark draft loop, with no GPU performance, cross-GPU speedup, or end-to-end speculative-decoding claim.",
+  "deterministic_output_check": {
+    "checked_values": 512,
+    "max_abs_difference": 0.0,
+    "passed": true,
+    "scope": "uniformly_spaced_sample_of_logits"
+  },
+  "dtype": "float32",
+  "evidence_type": "cpu_harness_smoke_test",
+  "experiment": "causal_lm_forward_batch_scaling",
+  "model": "synthetic-random-init(vocab=64,hidden=16,layers=1,heads=4)",
+  "multi_gpu_concurrency_tested": false,
+  "results": [
+    {
+      "batch_size": 1,
+      "iterations": 2,
+      "latency_seconds": {
+        "max": 0.12891570618376136,
+        "mean": 0.10467877914197743,
+        "min": 0.0804418521001935,
+        "p50": 0.0804418521001935,
+        "p90": 0.12891570618376136
+      },
+      "prompt_tokens_per_iteration": 8,
+      "prompt_tokens_per_second": 76.42427687420272,
+      "requests_per_second": 9.55303460927534,
+      "sequence_length": 8
+    },
+    {
+      "batch_size": 2,
+      "iterations": 2,
+      "latency_seconds": {
+        "max": 0.11297438573092222,
+        "mean": 0.09893551515415311,
+        "min": 0.084896644577384,
+        "p50": 0.084896644577384,
+        "p90": 0.11297438573092222
+      },
+      "prompt_tokens_per_iteration": 16,
+      "prompt_tokens_per_second": 161.7215008692291,
+      "requests_per_second": 20.215187608653636,
+      "sequence_length": 8
+    }
+  ],
+  "run_kind": "synthetic_causal_lm_forward_harness_smoke_test",
+  "seed": 1234,
+  "single_gpu_performance_evidence": false,
+  "system": {
+    "active_cuda_devices": 0,
+    "cuda_runtime_version": null,
+    "device": "cpu",
+    "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+    "python_version": "3.12.3",
+    "torch_version": "2.15.0+cpu",
+    "visible_cuda_device_count": 0
+  },
+  "timestamp_utc": "2026-11-22T21:01:12.385375+00:00",
+  "warmup_iterations": 1,
+  "workload_scope": "full_sequence_causal_lm_forward_no_kv_cache_no_draft_generation"
+}
